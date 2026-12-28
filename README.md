@@ -2,15 +2,15 @@
 
 I moved from Windows 11 to Arch Linux and have used multiple AI agents side by side for nearly a year. During that migration, and in everyday use on Arch since, the same problems kept surfacing.
 
-The agents' work is excellent. But I am still the actual user of this machine, and the one who bears the consequences — all of them, including outcomes I could not have foreseen. An AI has deleted data by mistake on my machine. That is why I need stronger management of what the agents do — and the current state gives me very little of it. Their work is hard for me to trace: they write scripts, edit dotfiles, add systemd units and timers, patch configs, and reach into layers of the system I cannot picture, let alone audit. I suspect I am not the only person in this position.
+The agents' work is excellent. But I am still the actual user of this machine, and the one who bears the consequences — all of them, including outcomes I could not have foreseen. An AI has deleted data by mistake on my machine. That is why I need stronger management of what the agents do, and the current state gives me very little of it: their changes (scripts, dotfiles, systemd units and timers, config edits) reach into layers of the system I cannot picture, let alone audit. Over time this becomes a security risk and a management burden, and it is worse for people who are not technical experts. I suspect I am not the only person in this position.
 
 The agents can do things I cannot. But at a minimum I need to see and know what they did, and what state each result is in — abandoned or still running, and whether handing over to the next agent can reliably preserve the previous agent's work. That visibility is the part of safety I can actually grasp.
 
 ## The problem
 
-I chose to run three or more AI agents on the same machine to match task weight and control cost: each agent takes a different job, writes its own scripts, or adjusts system-level settings. Over time this turns into a security risk and a management burden, and it is worse for people who are not technical experts and cannot audit what was changed. Three things worry me specifically:
+I run three or more agents on the same machine to match task weight and control cost. Three things worry me when they rotate:
 
-1. I forget what the agents have done. Scripts, config edits, services, timers, one-off changes — they are scattered and undocumented.
+1. I forget what the agents have done. Their changes are scattered and undocumented.
 2. The agents do not know what the other changed. When they alternate, they can step on each other's work.
 3. When I migrate to a new machine, I have no reliable list of what to bring, what to rebuild, and what to drop.
 
@@ -63,15 +63,15 @@ If you know an existing open-source tool that does this — or a combination tha
 
 我从 Windows 11 转到 Arch Linux，带着近一年同时使用多个 AI 代理的经验。在那次系统迁移中，以及此后在 Arch 上的日常使用中，同一批问题反复出现。
 
-代理的工作非常出色。但我仍是这台电脑的实际使用者，也是后果的承担者——所有后果都由我承担，包括我无法预料的那些。曾有 AI 在我的电脑上误删资料。因此我必须加强对代理工作的管理，而现状几乎给不了我这种管理：它们的工作我已难以追踪——它们写脚本、改 dotfiles、添加 systemd 单元与定时器、修改配置，深入到系统层面，我既无法有效想象，更无从审计。想来不止我一人身处这种境地。
+代理的工作非常出色。但我仍是这台电脑的实际使用者，也是后果的承担者——所有后果都由我承担，包括我无法预料的那些。曾有 AI 在我的电脑上误删资料。因此我必须加强对代理工作的管理，而现状几乎给不了我这种管理：它们的改动（脚本、dotfiles、systemd 单元与定时器、配置修改）深入到系统层面，我既无法有效想象，更无从审计。日久，这成为安全隐患与管理压力，对非技术出身的人更甚。想来不止我一人身处这种境地。
 
 代理能做到我做不到的事。但至少，我必须能看到、知道它们做了什么，以及每项成果处于什么状态——已废弃还是仍在运行，转交给下一个代理时能否可靠地保住上一个代理的工作成果。这种可见性，是我能实实在在握住的那一部分安全。
 
 ### 问题
 
-为匹配任务轻重与控制成本，我在同一台电脑上使用了三个以上 AI 代理：每个代理接不同的活，写各自的脚本，或调整系统层面的设置。日久，这成为安全隐患与管理压力，对无法审阅改了什么、非技术出身的人更甚。具体有三忧：
+为匹配任务轻重与控制成本，我在同一台机器上使用三个以上代理。它们轮换时，有三件事让我担忧：
 
-1. 我忘了代理做过什么。脚本、配置修改、服务、定时器、一次性改动，散乱且无文档。
+1. 我忘了代理做过什么。它们的改动散乱且无文档。
 2. 代理不知道彼此改了什么。轮换使用时，可能互相踩到对方的工作。
 3. 迁移到新机器时，没有一份可靠清单说清该带什么、该重建什么、该丢什么。
 
