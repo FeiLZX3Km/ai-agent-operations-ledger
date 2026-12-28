@@ -1,6 +1,10 @@
 # Looking for existing tooling — or an implementer — for an AI-agent operations ledger
 
-I run several AI coding agents on one personal Linux machine. Over months they have written scripts, edited dotfiles, added systemd units and timers, and patched configs for me. That work has become hard to keep track of, and I suspect I am not alone.
+I moved from Windows 11 to Arch Linux and have used multiple AI agents side by side for nearly a year. During that migration, and in everyday use on Arch since, the same problems kept surfacing.
+
+The agents' work is excellent. But I am still the actual user of this machine, and the one who bears the consequences — all of them, including outcomes I could not have foreseen. An AI has deleted data by mistake on my machine. That is why I need stronger management of what the agents do — and the current state gives me very little of it. Their work is hard for me to trace: they write scripts, edit dotfiles, add systemd units and timers, patch configs, and reach into layers of the system I cannot picture, let alone audit. I suspect I am not the only person in this position.
+
+The agents can do things I cannot. But at a minimum I need to see and know what they did, and what state each result is in — abandoned or still running, and whether handing over to the next agent can reliably preserve the previous agent's work. That visibility is the part of safety I can actually grasp.
 
 ## The problem
 
@@ -57,7 +61,11 @@ If you know an existing open-source tool that does this — or a combination tha
 
 ### 寻找现成工具，或愿意实现的人：AI 代理运维台账
 
-我在同一台个人 Linux 电脑上使用多个 AI 编程代理。数月来，它们替我写脚本、改 dotfiles、添加 systemd 单元与定时器、修改配置。这些工作已难以追踪，想来不是我一个人的问题。
+我从 Windows 11 转到 Arch Linux，带着近一年同时使用多个 AI 代理的经验。在那次系统迁移中，以及此后在 Arch 上的日常使用中，同一批问题反复出现。
+
+代理的工作非常出色。但我仍是这台电脑的实际使用者，也是后果的承担者——所有后果都由我承担，包括我无法预料的那些。曾有 AI 在我的电脑上误删资料。因此我必须加强对代理工作的管理，而现状几乎给不了我这种管理：它们的工作我已难以追踪——它们写脚本、改 dotfiles、添加 systemd 单元与定时器、修改配置，深入到系统层面，我既无法有效想象，更无从审计。想来不止我一人身处这种境地。
+
+代理能做到我做不到的事。但至少，我必须能看到、知道它们做了什么，以及每项成果处于什么状态——已废弃还是仍在运行，转交给下一个代理时能否可靠地保住上一个代理的工作成果。这种可见性，是我能实实在在握住的那一部分安全。
 
 ### 问题
 
